@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch MainApp",
+      "request": "launch",
+      "mainClass": "main.MainApp",
+      "projectName": "FinalAssignmentOOP",
+      "classPaths": [
+        "${workspaceFolder}/bin",
+        "${workspaceFolder}/lib/mysql-connector-j-9.5.0.jar"
+      ]
+    },
+    {
+      "type": "java",
+      "name": "Launch LoginRegisterFrame",
+      "request": "launch",
+      "mainClass": "main.LoginRegisterFrame",
+      "projectName": "FinalAssignmentOOP",
+      "classPaths": [
+        "${workspaceFolder}/bin",
+        "${workspaceFolder}/lib/mysql-connector-j-9.5.0.jar"
+      ]
+    }
+  ]
+}
